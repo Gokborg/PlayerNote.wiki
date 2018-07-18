@@ -12,6 +12,8 @@ If a player did a positive action:
 
 `/playernote <player_name> + <note>`
 
+**----------------------------------------------**
+
 To check a player's list of rights and wrongs do:
 
 `/getplayernote <player_name> + `
@@ -20,6 +22,6 @@ To check a player's list of rights and wrongs do:
 
 To check a player's reputation:
 
-/rep <player_name>
+`/rep <player_name>`
 
 **NOTE: Positive notes increase reputation | Negative notes decrease reputation**
