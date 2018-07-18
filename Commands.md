@@ -12,8 +12,6 @@ If a player did a positive action:
 
 `/playernote <player_name> + <note>`
 
-**----------------------------------------------**
-
 To check a player's list of rights and wrongs do:
 
 `/getplayernote <player_name> + `
