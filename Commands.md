@@ -1,15 +1,12 @@
 If a player did a negative action:
-
 `/playernote <player_name> - <note>`
 
 If a player created a major issue:
-
 `/playernote <player_name> - <note> <!>`
 
 **NOTE: "!" marks a note with a high importance**
 
 If a player did a positive action:
-
 `/playernote <player_name> + <note>`
 
 To check a player's list of rights and wrongs do:
